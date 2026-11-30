@@ -1097,7 +1097,7 @@ td.angka, th.angka { text-align: right; font-variant-numeric: tabular-nums; }
 
 /* ── Halaman angkatan: kolom samping ─────────────────────────────────────
    Daftar isi di atas, legenda arti status di bawahnya. Kolom ini lengket: daftar
-   isi yang panjang (CPNS 2027 punya 18 bagian informasi) digulir di dalam kolomnya
+   isi yang panjang (CPNS 2026 punya 20 bagian informasi) digulir di dalam kolomnya
    sendiri, bukan terpotong di dasar layar. Header setinggi 65px, jadi top 84px
    menyisakan jarak. Di layar sempit kolom jatuh ke bawah halaman dan tak lagi
    lengket (blok 1023.98px di bawah). */

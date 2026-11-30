@@ -285,23 +285,26 @@ menghitung per baris membuat TPK PCPM 41 terbaca kurang 175, padahal sebenarnya
   dari halaman pembaca.
 - Sekolah kedinasan yang belum ditulis: SIPENCATAR (Kemenhub), STIN (BIN),
   Poltek SSN (BSSN), STIS (BPS), STMKG (BMKG), Poltekim/Poltekip.
-- Angka mapping SKD CPNS 2026 diambil dari sheet berlabel "15 Paket", tetapi
-  totalnya sama dengan 30 paket. Jumlah paket sengaja dikosongkan sampai maksud
-  sheet itu dipastikan; catatannya ikut tampil di halaman subtes.
-- Contoh soal SKD CPNS 2027 dan SKD Sekolah Kedinasan 2026 adalah satu paket
-  110 soal (TWK 30, TIU 35, TKP 45) dari SKD Generator, ditulis sekali di
-  `data/jadiasn/cpns/a2027/contoh-skd.ts` dan dipakai bersama kedua angkatan.
-  Materi dan mapping keduanya mengikuti Mapping SKD 2027 (3 paket x 30, 35, dan
-  45 soal). Semua soalnya berstatus draft. Paket dibuat ulang 2026-11-05 dari
-  SKD Generator (HEAD `3d4e92e`, ada perubahan belum di-commit) dengan
-  `npm run generate -- --profile tryout-2027 --twk accepted --tkp accepted --tiu accepted --paket 1 --seed PK-SKD-2027-PAKET-2`.
-  TWK dan 21 soal TIU dari contoh tryout internal; TKP dari 144 kasus orisinal
-  generator (skor 1 sampai 5 adalah skor rubrik latihan); 14 soal TIU (5 silogisme,
-  1 analogi dua kata, 8 figural bergambar) dibangkitkan mesin generator dan belum
-  ditelaah ahli. Gambar figural dirender dari SVG generator ke
-  `public/gambar/jadiasn/cpns2027-tiu-*.png`. Kedua angkatan sengaja tidak punya target di
-  `skrip/ke-data.mjs`, supaya paket ini tidak tertimpa data Markaz. Contoh lama
-  (soal tulisan tangan, hasil Markaz, dan 125 contoh riset) masih ada di riwayat git.
+- Formasi CPNS 2026 (JadiASN) diisi ulang di rilis 1.13.0 dari riset "JadiASN - Riset
+  Seleksi CPNS 2026" (tab New: Kisi-Kisi 2026) dan KEPMENPANRB No. 674 Tahun 2026;
+  Formasi 2027 dihapus dan `/jadiasn/cpns/2027/...` dialihkan ke `/2026/...` di
+  `next.config.mjs`. Jadwal seleksi di sana perkiraan dan PERMENPANRB No. 18 Tahun 2026
+  belum dibaca (bobot nilai akhir sengaja tidak ditulis).
+- Contoh soal SKD CPNS 2026 disusun tangan dari dua sumber, semuanya berstatus draft:
+  (1) paket 110 soal (TWK 30, TIU 35, TKP 45) dari SKD Generator, ditulis sekali di
+  `data/jadiasn/cpns/paket-skd-generator.ts` dan dipakai utuh oleh SKD Sekolah Kedinasan
+  2026; JadiASN menampilkan turunannya (`a2026/contoh-paket.ts`: label 2026, tanpa TIU nomor
+  6, 30, dan 31 yang tipenya dihapus dari kisi-kisi); (2) 40 contoh per materi kisi-kisi 2026
+  dari presentasi internal "Product Knowledge Kisi-Kisi SKD 2026" (`a2026/contoh-kisi-2026.ts`,
+  nomor melanjutkan paket: TWK 31 sampai 40, TIU 36 sampai 59, TKP 46 sampai 51), gambarnya di
+  `public/gambar/jadiasn/skd2026-*.png`. Paket dibuat 2026-11-05 dari SKD Generator (HEAD
+  `3d4e92e`, ada perubahan belum di-commit) dengan
+  `npm run generate -- --profile tryout-2027 --twk accepted --tkp accepted --tiu accepted --paket 1 --seed PK-SKD-2027-PAKET-2`;
+  gambar figuralnya `public/gambar/jadiasn/cpns2027-tiu-*.png`. Materi dan mapping memakai
+  Mapping SKD generator (3 paket x 30, 35, dan 45 soal). Soal Kecukupan Data paket (TIU 15
+  sampai 20) menunggu telaah karena bentuknya dirombak di kisi-kisi 2026. Berkas contoh JadiASN
+  tidak punya target di `skrip/ke-data.mjs`, supaya tidak tertimpa data Markaz. Contoh lama
+  (hasil Markaz, 125 contoh riset 2027) masih ada di riwayat git.
 - Rilis 1.7.0 diisi dari dokumen riset di shared drive tim (diekspor lewat
   service account Agent Office): Riset Psikologi PT KAI, Pa PK - Riset, Riset dan
   Kurikulum PPPK Sekolah Rakyat 2026, dan Riset dan Kurikulum PPG 2026. Gambarnya

@@ -3,7 +3,7 @@ import {
   contohGeneratorTwk,
   contohGeneratorTiu,
   contohGeneratorTkp,
-} from '../../../jadiasn/cpns/a2027/contoh-skd';
+} from '../../../jadiasn/cpns/paket-skd-generator';
 
 /**
  * Seleksi Kompetensi Dasar (SKD) 2026, tahap 2 dari alur seleksi sekolah
@@ -15,9 +15,11 @@ import {
  *
  * Materi dan mapping tiap subtes mengikuti Mapping SKD 2027 dari SKD Generator
  * (chapter berkuota, 3 paket x 30, 35, dan 45 soal). Contoh soal: satu paket 110
- * soal dari SKD Generator (TWK 30, TIU 35, TKP 45), SAMA dengan paket SKD CPNS 2027
- * dan ditulis sekali di data/jadiasn/cpns/a2027/contoh-skd.ts, jadi perubahan di
- * sana berlaku di kedua angkatan. Ambang batas dan ketentuan di berkas ini tetap
+ * soal dari SKD Generator (TWK 30, TIU 35, TKP 45), SAMA dengan paket yang dipakai
+ * SKD CPNS 2026 (JadiASN) dan ditulis sekali di data/jadiasn/cpns/paket-skd-generator.ts,
+ * jadi perubahan di sana berlaku di kedua angkatan. JadiASN menampilkan versi turunan
+ * paket itu (tanpa tiga soal TIU yang tipenya tidak ada di kisi-kisi 2026); JadiSekdin
+ * memakai paket utuh. Ambang batas dan ketentuan di berkas ini tetap
  * milik SKD Sekolah Kedinasan. Contoh lama (soal tulisan tangan dan hasil Markaz)
  * sudah diganti; masih ada di riwayat git (commit 24ad183).
  *

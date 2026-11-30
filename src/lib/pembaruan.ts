@@ -27,6 +27,18 @@ export interface Rilis {
 
 export const PEMBARUAN: readonly Rilis[] = [
   {
+    versi: '1.13.0',
+    tanggal: '2026-11-30',
+    judul: 'JadiASN diperbarui menjadi CPNS TA 2026',
+    poin: [
+      'JadiASN CPNS Formasi 2026 diisi ulang dari riset terbaru dan Keputusan Menteri PANRB No. 674 Tahun 2026 (resmi, ditetapkan 20 November 2026). Status Formasi 2026 kini Terkonfirmasi. Yang diperbarui: persyaratan dan batas usia, kebutuhan khusus, materi SKD, nilai ambang batas, aturan memakai nilai SKD 2024, dan ketentuan SKB.',
+      'Jadwal seleksi TA 2026 ditulis sebagai info dengan catatan bahwa itu perkiraan, bukan jadwal resmi. Bobot nilai akhir SKD dan SKB belum ditulis karena peraturan menterinya belum dibaca tim.',
+      'Isi kisi-kisi berubah: TWK mengganti nama Pilar Negara menjadi Empat Konsensus Kebangsaan dan Bahasa Negara menjadi Bahasa Indonesia; TIU tidak lagi memuat Analogi verbal dan Figural Ketidaksamaan, dan memuat bentuk soal baru seperti Penalaran Induktif, Matriks Deret, dan Kecukupan Data; TKP tetap enam aspek. Ringkasan perubahannya ada di Informasi Seleksi.',
+      'Formasi 2027 digabung ke Formasi 2026 dan tidak ada lagi sebagai angkatan sendiri. Tautan lama yang berisi /2027 dialihkan otomatis ke /2026.',
+      'Contoh soal SKD JadiASN: satu paket 110 soal dari SKD Generator (tiga soal TIU yang tipenya sudah dihapus tidak ditampilkan) ditambah 40 contoh per materi kisi-kisi 2026, sehingga TWK 40, TIU 56, dan TKP 51 soal. Semuanya berstatus draft sampai ditelaah tim. Contoh Markaz yang lama diganti.',
+    ],
+  },
+  {
     versi: '1.12.0',
     tanggal: '2026-11-17',
     poin: [

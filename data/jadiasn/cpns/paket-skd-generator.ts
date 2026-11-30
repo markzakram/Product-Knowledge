@@ -3,8 +3,11 @@ import type { Kelompok } from '@/lib/skema';
 /**
  * Contoh soal SKD: satu paket penuh 110 soal dari SKD Generator (TWK 30, TIU 35, TKP 45).
  *
- * Dipakai bersama oleh SKD CPNS 2027 (data/jadiasn/cpns/a2027) dan SKD Sekolah Kedinasan 2026
+ * Dipakai bersama oleh SKD CPNS 2026 (data/jadiasn/cpns/a2026) dan SKD Sekolah Kedinasan 2026
  * (data/jadisekdin/skd/a2026): kedua angkatan mengimpor berkas ini, jadi paketnya SATU dan SAMA.
+ * Berkas ini dulu bernama a2027/contoh-skd.ts (SKD CPNS 2027 digabung ke 2026 pada rilis 1.13.0);
+ * isi soalnya tidak diubah, termasuk nama berkas gambar cpns2027-*. JadiSekdin memakai semua 110 soal;
+ * JadiASN a2026 menurunkan versi tampilannya (label 2026, tanpa TIU nomor 6, 30, 31) di a2026/contoh-paket.ts.
  * Ditulis sekali di sini, bukan disalin; gambar (figural dan acuan deret) ada di public/gambar/jadiasn/.
  *
  * Dibuat ulang 2026-11-05 dari SKD Generator (G:\Ali\code\SKD Generator, HEAD 3d4e92e, plus

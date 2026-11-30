@@ -50,18 +50,11 @@ function rumusGagal(teks) {
  * pembaca mengira opsi lain salah.
  */
 const PETA = {
-  jadiasn: {
-    keluar: 'data/jadiasn/cpns/a2026/contoh-skd.ts',
-    judul: 'Contoh soal SKD CPNS, diambil dari Markaz paket "02 Tryout Tryout SKD".',
-    ambil: [
-      { sumber: 'out/soal-jadiasn.json', lesson: 'TWK (Tes Wawasan Kebangsaan)', varian: 'contohTwk', mulaiNomor: 3, tipe: 'pg' },
-      { sumber: 'out/soal-jadiasn.json', lesson: 'TIU (Tes Intelegensi Umum)', varian: 'contohTiu', mulaiNomor: 1, tipe: 'pg' },
-      { sumber: 'out/soal-jadiasn.json', lesson: 'TKP (Tes Karakteristik Pribadi)', varian: 'contohTkp', mulaiNomor: 1, tipe: 'skala' },
-    ],
-  },
-  // SKD CPNS 2027 (data/jadiasn/cpns/a2027/contoh-skd.ts) dan SKD Sekolah Kedinasan 2026
-  // sengaja TIDAK ada di peta ini: isinya satu paket 110 soal dari SKD Generator yang dipakai
-  // bersama kedua angkatan. Target yang menulis ke berkas itu akan menimpanya dengan data Markaz.
+  // Target `jadiasn` dihapus (rilis 1.13.0): contoh soal SKD CPNS 2026 kini disusun tangan dari
+  // riset (presentasi kisi-kisi 2026) dan paket SKD Generator, bukan dari Markaz. Berkasnya
+  // (data/jadiasn/cpns/a2026/contoh-paket.ts dan contoh-kisi-2026.ts) tidak boleh tertimpa data
+  // Markaz. SKD Sekolah Kedinasan 2026 juga sengaja TIDAK ada di peta ini: paket 110 soal
+  // SKD Generator (data/jadiasn/cpns/paket-skd-generator.ts) dipakai bersama kedua tes.
   'jadipppk-2026': {
     keluar: 'data/jadipppk/pppk/a2026/contoh.ts',
     judul: 'Contoh soal seleksi kompetensi PPPK, dari paket tryout Markaz.',

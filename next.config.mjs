@@ -33,6 +33,13 @@ const nextConfig = {
         destination: '/jadisekdin/skd/2026/skd/:path*',
         permanent: true,
       },
+      // Formasi CPNS 2027 (draf riset Oktober 2026) digabung ke Formasi 2026 di rilis 1.13.0.
+      // Tahapan dan subtes di 2026 memakai kode yang sama (administrasi, skd/twk|tiu|tkp, skb/cat-bkn|tambahan).
+      {
+        source: '/jadiasn/cpns/2027/:path*',
+        destination: '/jadiasn/cpns/2026/:path*',
+        permanent: true,
+      },
     ];
   },
 };
