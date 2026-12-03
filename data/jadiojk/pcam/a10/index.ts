@@ -12,7 +12,10 @@ import { tahapWawancaraPanel } from './t5-wawancara-panel';
  * (Product Management, Oktober 2026), bukan dari paket tryout Markaz:
  *   Tahap 1  Tes Potensi Dasar: lengkap (subtes, jumlah soal, waktu dari dokumen
  *            riset; 22 contoh soal dari satu paket Tes OJK Generator)
- *   Tahap 2-5  hanya nama dan ringkasan dari urutan seleksi (bagian 2.2)
+ *   Tahap 2  Tes Kemampuan Umum: empat subtes menurut Mapping Tahap 2 PCAM 10 OJK
+ *            (bahan internal tim); 89 contoh soal dari satu paket Tes OJK Generator
+ *            Tahap 2 (TO-01)
+ *   Tahap 3-5  hanya nama dan ringkasan dari urutan seleksi (bagian 2.2)
  *
  * Nomor tahap mengikuti dokumen riset ("Tahap 1: Tes Potensi Dasar"), jadi
  * Seleksi Administrasi (sebelum Tahap 1) dan Penetapan dan Pemberkasan (sesudah
@@ -31,10 +34,11 @@ export const pcam10: Angkatan = {
   status: 'indikasi',
   ringkasan:
     'Lima tahap tes menurut dokumen riset: Tes Potensi Dasar, Tes Kemampuan Umum, Tes ' +
-    'Kepribadian dan Wawancara Psikologi, Tes Kesehatan, lalu Wawancara Panel. Baru Tahap 1 ' +
-    '(Tes Potensi Dasar) yang terisi lengkap; Tahap 2 sampai 5 masih dalam proses riset. ' +
-    'Jalur MLE memakai materi Tahap 1 yang sama.',
-  diperbarui: '2026-11-05',
+    'Kepribadian dan Wawancara Psikologi, Tes Kesehatan, lalu Wawancara Panel. Tahap 1 ' +
+    '(Tes Potensi Dasar) dan Tahap 2 (Tes Kemampuan Umum) sudah terisi, lengkap dengan contoh soal; ' +
+    'Tahap 3 sampai 5 masih dalam proses riset. Isi Tahap 2 mengikuti rancangan tim (Mapping Tahap 2), ' +
+    'bukan pengumuman resmi. Jalur MLE memakai materi Tahap 1 yang sama.',
+  diperbarui: '2026-12-03',
   info: [
     {
       tipe: 'lainnya',
@@ -89,6 +93,27 @@ export const pcam10: Angkatan = {
         'Snapshot 2026-11-05 dari generator dengan perubahan yang belum di-commit. Soal ' +
         'bentukan generator, bukan soal ujian sungguhan; validator internal generator lulus ' +
         '(22 dari 22 butir, tanpa butir kembar). Berstatus draft sampai ditelaah tim akademik.',
+    },
+    {
+      jenis: 'internal',
+      judul: 'Mapping Tahap 2 PCAM 10 OJK dan bahan Tes OJK Generator Tahap 2 (Blueprint, Rancangan Fitur TKU)',
+      tanggalAkses: '2026-12-03',
+      keandalan: 'asumsi',
+      catatan:
+        'Sumber nama subtes, chapter, bentuk soal, jumlah soal, waktu, navigasi, dan sistem ' +
+        'penilaian Tahap 2. Rancangan tim, bukan pengumuman resmi OJK. Berbeda dari tabel riset ' +
+        'awal: Bahasa Inggris 12 soal 15 menit (tabel riset: 30 soal 25 menit).',
+    },
+    {
+      jenis: 'internal',
+      judul: 'Tes OJK Generator Tahap 2 (HEAD 3672beb, benih pcam-10, paket TO-01)',
+      tanggalAkses: '2026-12-03',
+      keandalan: 'asumsi',
+      catatan:
+        'Sumber 89 contoh soal Tahap 2: Penalaran Induktif 15, Penalaran Deduktif 12, Bahasa ' +
+        'Inggris 12, dan Pengetahuan Sektor Jasa Keuangan 50. Paket TO-01 sudah melalui QC 1 dan ' +
+        'QC 2 tim; validator internal generator lulus. Soal bentukan generator, bukan soal ujian ' +
+        'sungguhan. Berstatus draft sampai ditelaah tim akademik.',
     },
   ],
 };

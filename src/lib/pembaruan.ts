@@ -27,6 +27,18 @@ export interface Rilis {
 
 export const PEMBARUAN: readonly Rilis[] = [
   {
+    versi: '1.14.0',
+    tanggal: '2026-12-03',
+    judul: 'JadiOJK PCAM 10: Tahap 2 (Tes Kemampuan Umum) terisi',
+    poin: [
+      'Tahap 2 PCAM 10 (Tes Kemampuan Umum) sekarang punya empat subtes: Penalaran Induktif 15 soal 18 menit, Penalaran Deduktif 12 soal 18 menit, Bahasa Inggris 12 soal 15 menit, dan Pengetahuan Sektor Jasa Keuangan 50 soal 60 menit. Isinya mengikuti rancangan tim (Mapping Tahap 2), bukan pengumuman resmi OJK, jadi statusnya Indikasi.',
+      'Bahasa Inggris berubah dari 30 soal 25 menit menjadi 12 soal 15 menit, mengikuti Mapping Tahap 2. Angka lama berasal dari tabel riset awal.',
+      'Ada 89 contoh soal dari satu paket Tes OJK Generator Tahap 2: Induktif 15, Deduktif 12, Bahasa Inggris 12, dan Pengetahuan SJK 50. Semuanya berstatus draft sampai ditelaah tim.',
+      'Soal interaktif tampil tanpa jawaban: Fill Shape, Drag the Line, dan denah Room sebagai gambar; Calendar sebagai tabel; Timeline, Timeslot, dan Badges sebagai daftar teks. Jawabannya ditulis sebagai isian singkat. Orang pada soal hanya tampil sebagai nama. Pembahasan Induktif dan Deduktif dilengkapi gambar langkah penyelesaian.',
+      'Beberapa butir Pengetahuan SJK dan Bahasa Inggris memakai fakta yang masih menunggu telaah tim.',
+    ],
+  },
+  {
     versi: '1.13.0',
     tanggal: '2026-11-30',
     judul: 'JadiASN diperbarui menjadi CPNS TA 2026',
